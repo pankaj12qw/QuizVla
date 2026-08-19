@@ -1,0 +1,722 @@
+[
+    {
+        "question": "Which language runs in a web browser?",
+        "options": [
+            "Java",
+            "C",
+            "Python",
+            "Javascript"
+        ],
+        "answer": "Javascript"
+    },
+    {
+        "question": "What does CSS stands for?",
+        "options": [
+            "Central Style Sheet",
+            "Cascading Style Sheet",
+            "Cascading Simple Sheet",
+            "Cars SUVs Sailboats"
+        ],
+        "answer": "Cascading Style Sheet"
+    },
+    {
+        "question": "Who created JavaScript?",
+        "options": [
+            "James Gosling",
+            "Brendan Eich",
+            "Guido van Rossum",
+            "Dennis Ritchie"
+        ],
+        "answer": "Brendan Eich"
+    },
+    {
+        "question": "Which company developed React?",
+        "options": [
+            "Google",
+            "Microsoft",
+            "Facebook",
+            "Twitter"
+        ],
+        "answer": "Facebook"
+    },
+    {
+        "question": "Which hook is used to manage state in React?",
+        "options": [
+            "useEffect",
+            "useState",
+            "useRef",
+            "useMemo"
+        ],
+        "answer": "useState"
+    },
+    {
+        "question": "Which symbol is used for comments in JavaScript?",
+        "options": [
+            "//",
+            "<!-- -->",
+            "#",
+            "/* */ only"
+        ],
+        "answer": "//"
+    },
+    {
+        "question": "Which method converts JSON data into a JavaScript object?",
+        "options": [
+            "JSON.stringify()",
+            "JSON.parse()",
+            "JSON.convert()",
+            "JSON.object()"
+        ],
+        "answer": "JSON.parse()"
+    },
+    {
+        "question": "Which HTML tag is used to include JavaScript?",
+        "options": [
+            "<js>",
+            "<javascript>",
+            "<script>",
+            "<code>"
+        ],
+        "answer": "<script>"
+    },
+    {
+        "question": "Which CSS property changes text color?",
+        "options": [
+            "font-style",
+            "background-color",
+            "color",
+            "text-align"
+        ],
+        "answer": "color"
+    },
+    {
+        "question": "Which React hook runs after component renders?",
+        "options": [
+            "useState",
+            "useEffect",
+            "useContext",
+            "useReducer"
+        ],
+        "answer": "useEffect"
+    },
+    {
+        "question": "Which keyword is used to declare a constant in JavaScript?",
+        "options": [
+            "let",
+            "var",
+            "const",
+            "constant"
+        ],
+        "answer": "const"
+    },
+    {
+        "question": "Which tool is used to bundle Vite React projects?",
+        "options": [
+            "Webpack",
+            "Parcel",
+            "esbuild",
+            "Rollup"
+        ],
+        "answer": "esbuild"
+    },
+    {
+        "question": "Which keyword declares a block-scoped variable?",
+        "options": [
+            "var",
+            "let",
+            "define",
+            "int"
+        ],
+        "answer": "let"
+    },
+    {
+        "question": "Which operator checks both value and type?",
+        "options": [
+            "==",
+            "=",
+            "===",
+            "!="
+        ],
+        "answer": "==="
+    },
+    {
+        "question": "Which method adds an element at the end of an array?",
+        "options": [
+            "push()",
+            "pop()",
+            "shift()",
+            "unshift()"
+        ],
+        "answer": "push()"
+    },
+    {
+        "question": "Which method removes the last element of an array?",
+        "options": [
+            "push()",
+            "pop()",
+            "shift()",
+            "splice()"
+        ],
+        "answer": "pop()"
+    },
+    {
+        "question": "Which function converts a string to integer?",
+        "options": [
+            "parseInt()",
+            "toString()",
+            "Number()",
+            "parseFloat()"
+        ],
+        "answer": "parseInt()"
+    },
+    {
+        "question": "Which statement is used for decision making?",
+        "options": [
+            "for",
+            "if",
+            "loop",
+            "switch only"
+        ],
+        "answer": "if"
+    },
+    {
+        "question": "Which loop runs at least once?",
+        "options": [
+            "for",
+            "while",
+            "do...while",
+            "foreach"
+        ],
+        "answer": "do...while"
+    },
+    {
+        "question": "Which method converts object to JSON string?",
+        "options": [
+            "JSON.parse()",
+            "JSON.stringify()",
+            "JSON.object()",
+            "JSON.convert()"
+        ],
+        "answer": "JSON.stringify()"
+    },
+    {
+        "question": "What is the output of typeof null?",
+        "options": [
+            "null",
+            "object",
+            "undefined",
+            "string"
+        ],
+        "answer": "object"
+    },
+    {
+        "question": "Which symbol is used for arrow function?",
+        "options": [
+            "=>",
+            "->",
+            "==>",
+            "::"
+        ],
+        "answer": "=>"
+    },
+    {
+        "question": "Which keyword stops a loop?",
+        "options": [
+            "stop",
+            "exit",
+            "break",
+            "return"
+        ],
+        "answer": "break"
+    },
+    {
+        "question": "Which keyword skips current iteration?",
+        "options": [
+            "continue",
+            "skip",
+            "pass",
+            "next"
+        ],
+        "answer": "continue"
+    },
+    {
+        "question": "Which array method is used to loop over elements?",
+        "options": [
+            "map()",
+            "reduce()",
+            "filter()",
+            "forEach()"
+        ],
+        "answer": "forEach()"
+    },
+    {
+        "question": "Which method creates a new array with filtered elements?",
+        "options": [
+            "map()",
+            "filter()",
+            "reduce()",
+            "slice()"
+        ],
+        "answer": "filter()"
+    },
+    {
+        "question": "Which method transforms each element in array?",
+        "options": [
+            "map()",
+            "reduce()",
+            "find()",
+            "every()"
+        ],
+        "answer": "map()"
+    },
+    {
+        "question": "Which keyword defines a class?",
+        "options": [
+            "function",
+            "object",
+            "class",
+            "define"
+        ],
+        "answer": "class"
+    },
+    {
+        "question": "Which method joins array elements into string?",
+        "options": [
+            "join()",
+            "concat()",
+            "combine()",
+            "merge()"
+        ],
+        "answer": "join()"
+    },
+    {
+        "question": "Which object handles asynchronous operations?",
+        "options": [
+            "Promise",
+            "Async",
+            "Thread",
+            "Callback"
+        ],
+        "answer": "Promise"
+    },
+    {
+        "question": "Which keyword is used with Promise?",
+        "options": [
+            "await",
+            "wait",
+            "pause",
+            "delay"
+        ],
+        "answer": "await"
+    },
+    {
+        "question": "Which method finds first matching element?",
+        "options": [
+            "filter()",
+            "find()",
+            "map()",
+            "search()"
+        ],
+        "answer": "find()"
+    },
+    {
+        "question": "What is React?",
+        "options": [
+            "A database",
+            "A JavaScript library for UI",
+            "A backend framework",
+            "A programming language"
+        ],
+        "answer": "A JavaScript library for UI"
+    },
+    {
+        "question": "Which company developed React?",
+        "options": [
+            "Google",
+            "Facebook",
+            "Microsoft",
+            "Amazon"
+        ],
+        "answer": "Facebook"
+    },
+    {
+        "question": "What is JSX?",
+        "options": [
+            "A database",
+            "A JavaScript extension for writing UI",
+            "A CSS framework",
+            "A server"
+        ],
+        "answer": "A JavaScript extension for writing UI"
+    },
+    {
+        "question": "Which hook is used to manage state?",
+        "options": [
+            "useEffect",
+            "useState",
+            "useRef",
+            "useMemo"
+        ],
+        "answer": "useState"
+    },
+    {
+        "question": "Which hook is used for side effects?",
+        "options": [
+            "useState",
+            "useEffect",
+            "useContext",
+            "useReducer"
+        ],
+        "answer": "useEffect"
+    },
+    {
+        "question": "What is a component in React?",
+        "options": [
+            "A database table",
+            "Reusable UI block",
+            "CSS file",
+            "Server"
+        ],
+        "answer": "Reusable UI block"
+    },
+    {
+        "question": "Which keyword creates a functional component?",
+        "options": [
+            "function",
+            "class",
+            "component",
+            "define"
+        ],
+        "answer": "function"
+    },
+    {
+        "question": "What is props used for?",
+        "options": [
+            "Managing state",
+            "Passing data to components",
+            "Routing",
+            "Styling"
+        ],
+        "answer": "Passing data to components"
+    },
+    {
+        "question": "Props are ____.",
+        "options": [
+            "Mutable",
+            "Immutable",
+            "Numbers only",
+            "Functions only"
+        ],
+        "answer": "Immutable"
+    },
+    {
+        "question": "Which hook stores mutable values without re-render?",
+        "options": [
+            "useState",
+            "useEffect",
+            "useRef",
+            "useMemo"
+        ],
+        "answer": "useRef"
+    },
+    {
+        "question": "Which hook optimizes performance by memoizing value?",
+        "options": [
+            "useState",
+            "useMemo",
+            "useEffect",
+            "useRef"
+        ],
+        "answer": "useMemo"
+    },
+    {
+        "question": "Which hook is used for global state sharing?",
+        "options": [
+            "useState",
+            "useEffect",
+            "useContext",
+            "useRef"
+        ],
+        "answer": "useContext"
+    },
+    {
+        "question": "Virtual DOM improves ____.",
+        "options": [
+            "Security",
+            "Performance",
+            "Database",
+            "Routing"
+        ],
+        "answer": "Performance"
+    },
+    {
+        "question": "Which attribute is used instead of class in JSX?",
+        "options": [
+            "class",
+            "className",
+            "style",
+            "css"
+        ],
+        "answer": "className"
+    },
+    {
+        "question": "Which attribute is used for inline styles?",
+        "options": [
+            "css",
+            "style",
+            "class",
+            "design"
+        ],
+        "answer": "style"
+    },
+    {
+        "question": "Keys in React lists help in ____.",
+        "options": [
+            "Security",
+            "Performance optimization",
+            "Styling",
+            "Routing"
+        ],
+        "answer": "Performance optimization"
+    },
+    {
+        "question": "Which method is used to render React app?",
+        "options": [
+            "ReactDOM.render()",
+            "renderApp()",
+            "start()",
+            "createApp()"
+        ],
+        "answer": "ReactDOM.render()"
+    },
+    {
+        "question": "Which package is required for routing?",
+        "options": [
+            "react-router-dom",
+            "react-route",
+            "router-react",
+            "react-navigation"
+        ],
+        "answer": "react-router-dom"
+    },
+    {
+        "question": "Which component defines navigation links?",
+        "options": [
+            "Route",
+            "Link",
+            "Switch",
+            "Navigate"
+        ],
+        "answer": "Link"
+    },
+    {
+        "question": "Which hook is used in React Router v6 for navigation?",
+        "options": [
+            "useHistory",
+            "useNavigate",
+            "useRoute",
+            "useLink"
+        ],
+        "answer": "useNavigate"
+    },
+    {
+        "question": "React components must return ____.",
+        "options": [
+            "HTML",
+            "JSX",
+            "CSS",
+            "JSON"
+        ],
+        "answer": "JSX"
+    },
+    {
+        "question": "Which hook replaces lifecycle methods in functional components?",
+        "options": [
+            "useEffect",
+            "useState",
+            "useRef",
+            "useMemo"
+        ],
+        "answer": "useEffect"
+    },
+    {
+        "question": "Which hook manages complex state logic?",
+        "options": [
+            "useReducer",
+            "useState",
+            "useRef",
+            "useEffect"
+        ],
+        "answer": "useReducer"
+    },
+    {
+        "question": "Fragments are used to ____.",
+        "options": [
+            "Add styling",
+            "Wrap multiple elements",
+            "Handle routing",
+            "Store state"
+        ],
+        "answer": "Wrap multiple elements"
+    },
+    {
+        "question": "React.Fragment shorthand is ____.",
+        "options": [
+            "<> </>",
+            "<Fragment>",
+            "<F>",
+            "<>"
+        ],
+        "answer": "<> </>"
+    },
+    {
+        "question": "Controlled components use ____.",
+        "options": [
+            "DOM state",
+            "React state",
+            "Database",
+            "Server"
+        ],
+        "answer": "React state"
+    },
+    {
+        "question": "Uncontrolled components use ____.",
+        "options": [
+            "Refs",
+            "State",
+            "Props",
+            "Reducer"
+        ],
+        "answer": "Refs"
+    },
+    {
+        "question": "Which hook is used for performance optimization of functions?",
+        "options": [
+            "useMemo",
+            "useCallback",
+            "useState",
+            "useEffect"
+        ],
+        "answer": "useCallback"
+    },
+    {
+        "question": "React is mainly used for ____.",
+        "options": [
+            "Backend development",
+            "UI development",
+            "Database",
+            "Networking"
+        ],
+        "answer": "UI development"
+    },
+    {
+        "question": "What is lifting state up?",
+        "options": [
+            "Deleting state",
+            "Moving state to parent component",
+            "Using Redux",
+            "Using hooks"
+        ],
+        "answer": "Moving state to parent component"
+    },
+    {
+        "question": "Which file typically starts a Vite React app?",
+        "options": [
+            "App.jsx",
+            "index.js",
+            "main.jsx",
+            "start.js"
+        ],
+        "answer": "main.jsx"
+    },
+    {
+        "question": "React uses one-way data flow.",
+        "options": [
+            "True",
+            "False",
+            "Both",
+            "None"
+        ],
+        "answer": "True"
+    },
+    {
+        "question": "Which hook runs only once on mount?",
+        "options": [
+            "useEffect([])",
+            "useState()",
+            "useRef()",
+            "useMemo()"
+        ],
+        "answer": "useEffect([])"
+    },
+    {
+        "question": "Which function updates state?",
+        "options": [
+            "setState function",
+            "update()",
+            "change()",
+            "modify()"
+        ],
+        "answer": "setState function"
+    },
+    {
+        "question": "Which hook handles side effects like API calls?",
+        "options": [
+            "useState",
+            "useEffect",
+            "useReducer",
+            "useRef"
+        ],
+        "answer": "useEffect"
+    },
+    {
+        "question": "React components should start with ____ letter.",
+        "options": [
+            "Lowercase",
+            "Uppercase",
+            "Number",
+            "Symbol"
+        ],
+        "answer": "Uppercase"
+    },
+    {
+        "question": "Which method prevents default form behavior?",
+        "options": [
+            "prevent()",
+            "stop()",
+            "preventDefault()",
+            "cancel()"
+        ],
+        "answer": "preventDefault()"
+    },
+    {
+        "question": "State updates are ____.",
+        "options": [
+            "Synchronous always",
+            "Asynchronous sometimes",
+            "Never async",
+            "Blocking"
+        ],
+        "answer": "Asynchronous sometimes"
+    },
+    {
+        "question": "Which hook shares logic between components?",
+        "options": [
+            "Custom Hooks",
+            "useState",
+            "useEffect",
+            "useRef"
+        ],
+        "answer": "Custom Hooks"
+    },
+    {
+        "question": "React works well with which architecture?",
+        "options": [
+            "MVC",
+            "Component-Based Architecture",
+            "Monolithic",
+            "Procedural"
+        ],
+        "answer": "Component-Based Architecture"
+    }
+]
